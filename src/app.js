@@ -41,7 +41,24 @@ app.get('/api', (req, res) => {
 
 app.use('/api/auth', authRoutes);
 
+// Centralized error handler to ensure JSON responses and friendlier DB errors
+ 
+app.use((err, req, res, next) => {
+  logger.error('Unhandled error', err);
 
+  if (res.headersSent) {
+    return next(err);
+  }
 
+  if (err && (err.name === 'NeonDbError' || /Error connecting to database/i.test(err.message))) {
+    return res.status(503).json({
+      error: 'Database connection error',
+    });
+  }
+
+  return res.status(500).json({
+    error: 'Internal server error',
+  });
+});
 
 export default app;
