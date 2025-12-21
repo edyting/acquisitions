@@ -136,3 +136,97 @@
 {"level":"error","message":"Error authenticating the user: Error: invalid credentials","service":"acquisitions-api","timestamp":"2025-12-21T13:22:42.489Z"}
 {"level":"error","message":"Signin Error invalid credentials","service":"acquisitions-api","stack":"Error: invalid credentials\n    at authenticateUser (file:///home/edyting/Documents/projects/acquisitions/src/services/auth.service.js:73:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async signin (file:///home/edyting/Documents/projects/acquisitions/src/controllers/auth.controller.js:61:18)","timestamp":"2025-12-21T13:22:42.490Z"}
 {"level":"info","message":"::1 - - [21/Dec/2025:13:22:42 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 401 37 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T13:22:42.493Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/health","service":"acquisitions-api","timestamp":"2025-12-21T13:59:17.094Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:13:59:17 +0000] \"GET /health HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T13:59:17.104Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/health","service":"acquisitions-api","timestamp":"2025-12-21T13:59:29.718Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:13:59:29 +0000] \"GET /health HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T13:59:29.720Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/api/auth/sign-out","service":"acquisitions-api","timestamp":"2025-12-21T14:01:49.517Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:01:49 +0000] \"POST /api/auth/sign-out HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:01:49.519Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/api/auth/sign-out","service":"acquisitions-api","timestamp":"2025-12-21T14:02:30.598Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:02:30 +0000] \"POST /api/auth/sign-out HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:02:30.607Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/api/auth/sign-out","service":"acquisitions-api","timestamp":"2025-12-21T14:06:08.075Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:06:08 +0000] \"POST /api/auth/sign-out HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:06:08.085Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/","service":"acquisitions-api","timestamp":"2025-12-21T14:06:28.420Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:06:28 +0000] \"POST / HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:06:28.421Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/","service":"acquisitions-api","timestamp":"2025-12-21T14:06:39.074Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:06:39 +0000] \"POST / HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:06:39.082Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/","service":"acquisitions-api","timestamp":"2025-12-21T14:11:21.827Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:11:21 +0000] \"GET / HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:11:21.836Z"}
+{"ip":"::1","level":"warn","message":"Request blocked as bot","path":"/","service":"acquisitions-api","timestamp":"2025-12-21T14:13:01.408Z","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:13:01 +0000] \"GET / HTTP/1.1\" 403 60 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:13:01.409Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:13:49.113Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:13:49 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:13:49.121Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:13:52.787Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:13:52 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:13:52.789Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:13:54.424Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:13:54 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:13:54.426Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:13:55.871Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:13:55 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:13:55.873Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:13:57.296Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:13:57 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:13:57.299Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:13:58.837Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:13:58 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:13:58.838Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:00.127Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:00 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:00.128Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:01 +0000] \"GET / HTTP/1.1\" - - \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:01.311Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:01.378Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:12.288Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:12 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:12.290Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:13.734Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:13 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:13.737Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:15.724Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:15 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:15.726Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:16.853Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:16 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:16.854Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:18.003Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:18 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:18.005Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:19.307Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:19 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:19.309Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:20.684Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:20 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:20.685Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:21.832Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:21 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:21.833Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:22.821Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:22 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:22.823Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:23.783Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:23 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:23.784Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:24.931Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:24 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:24.932Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:26.256Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:26 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:26.259Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:27.543Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:27 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:27.544Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:28.598Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:28 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:28.600Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:29.607Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:29 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:29.609Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:30.519Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:30 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:30.522Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:31.762Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:31 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:31.764Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:32.862Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:32 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:32.864Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:34.100Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:34 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:34.102Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:35.078Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:35 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:35.080Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:36.198Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:36 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:36.200Z"}
+{"level":"info","message":"Hello from acquisitions!!!!","service":"acquisitions-api","timestamp":"2025-12-21T14:14:37.359Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:14:37 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:14:37.361Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:11 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:11.636Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:14 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:14.299Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:15 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:15.693Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:17 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:17.020Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:18 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:18.348Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:19 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:19.564Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:20 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:20.741Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:21 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:21.939Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:23 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:23.091Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:24 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:24.358Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:25 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:25.502Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:26 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:26.877Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:15:27 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:15:27.757Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:16:32 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:16:32.975Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:16:34 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:16:34.368Z"}
+{"level":"info","message":"::1 - - [21/Dec/2025:14:16:35 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"PostmanRuntime/7.51.0\"","service":"acquisitions-api","timestamp":"2025-12-21T14:16:35.800Z"}
