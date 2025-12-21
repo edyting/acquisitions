@@ -6,7 +6,11 @@ import {
   updateUser,
   deleteUser,
 } from '#controllers/user.controller.js';
-import { authenticateToken, requireAdmin, requireOwnershipOrAdmin } from '#middleware/auth.middleware.js';
+import {
+  authenticateToken,
+  requireAdmin,
+  requireOwnershipOrAdmin,
+} from '#middleware/auth.middleware.js';
 
 const router = express.Router();
 

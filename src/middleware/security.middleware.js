@@ -37,7 +37,9 @@ export const securityMiddleware = async (req, res, next) => {
         userAgent: req.get('User-Agent'),
         path: req.path,
       });
-      return res.status(403).json({ error: 'Forbidden', message: 'Bot traffic is not allowed' });
+      return res
+        .status(403)
+        .json({ error: 'Forbidden', message: 'Bot traffic is not allowed' });
     }
 
     // Shield (generic attack protection)
@@ -48,7 +50,12 @@ export const securityMiddleware = async (req, res, next) => {
         path: req.path,
         method: req.method,
       });
-      return res.status(403).json({ error: 'Forbidden', message: 'Request blocked by security policy' });
+      return res
+        .status(403)
+        .json({
+          error: 'Forbidden',
+          message: 'Request blocked by security policy',
+        });
     }
 
     // Rate limiting
@@ -69,7 +76,12 @@ export const securityMiddleware = async (req, res, next) => {
       path: req.path,
       method: req.method,
     });
-    return res.status(403).json({ error: 'Forbidden', message: 'Request blocked by security policy' });
+    return res
+      .status(403)
+      .json({
+        error: 'Forbidden',
+        message: 'Request blocked by security policy',
+      });
   } catch (e) {
     logger.error('Arcjet middleware error', e);
     // On Arcjet failure, allow the request rather than breaking the app

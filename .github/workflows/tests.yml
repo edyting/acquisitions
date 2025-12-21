@@ -62,7 +62,8 @@ fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY || 'GITHUB_STEP_SUMMARY', s);
         uses: actions/github-script@v6
         with:
           script: |
-            const fs = require('fs');
+              const fs = require('fs');
+              const core = require('@actions/core');
             if (!fs.existsSync('jest-results.json')) return;
             const results = JSON.parse(fs.readFileSync('jest-results.json', 'utf8'));
             const failures = [];
@@ -72,7 +73,7 @@ fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY || 'GITHUB_STEP_SUMMARY', s);
               });
             });
             for (const f of failures.slice(0, 10)) {
-              core.error(`Test failed: ${f.title}\n${f.message}`);
+                core.error(`Test failed: ${f.title}\n${f.message}`);
             }
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

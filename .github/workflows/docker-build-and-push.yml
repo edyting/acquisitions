@@ -39,7 +39,7 @@ jobs:
         uses: docker/metadata-action@v4
         with:
           images: |
-            ${{ secrets.DOCKER_USERNAME }}/${{ github.repository }}
+            ${{ secrets.DOCKER_USERNAME }}/${{ github.event.repository.name }}
           tags: |
             type=ref,event=branch
             type=sha
@@ -54,11 +54,11 @@ jobs:
           platforms: linux/amd64,linux/arm64
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
-          cache-from: type=registry,ref=${{ secrets.DOCKER_USERNAME }}/${{ github.repository }}:cache
-          cache-to: type=registry,ref=${{ secrets.DOCKER_USERNAME }}/${{ github.repository }}:cache,mode=max
+          cache-from: type=registry,ref=${{ secrets.DOCKER_USERNAME }}/${{ github.event.repository.name }}:cache
+          cache-to: type=registry,ref=${{ secrets.DOCKER_USERNAME }}/${{ github.event.repository.name }}:cache,mode=max
 
       - name: Publish summary
         run: |
           echo "## Docker Image Published" >> $GITHUB_STEP_SUMMARY
-          echo "Image: ${{ secrets.DOCKER_USERNAME }}/${{ github.repository }}" >> $GITHUB_STEP_SUMMARY
+          echo "Image: ${{ secrets.DOCKER_USERNAME }}/${{ github.event.repository.name }}" >> $GITHUB_STEP_SUMMARY
           echo "Tags: ${{ steps.meta.outputs.tags }}" >> $GITHUB_STEP_SUMMARY

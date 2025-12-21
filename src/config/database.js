@@ -6,13 +6,14 @@ import { drizzle } from 'drizzle-orm/neon-http';
 if (process.env.NODE_ENV === 'development') {
   neonConfig.fetchEndpoint = 'postgres://neon:npg@localhost:5432/neondb';
   neonConfig.useSecureWebSocket = false;
-  neonConfig.poolQueryViaFetch= true;
+  neonConfig.poolQueryViaFetch = true;
 }
-
 
 if (!process.env.DATABASE_URL) {
   // Fail fast with a clear message rather than a generic NeonDbError
-  throw new Error('DATABASE_URL environment variable is not set. Please configure your Neon connection string in a .env file.');
+  throw new Error(
+    'DATABASE_URL environment variable is not set. Please configure your Neon connection string in a .env file.'
+  );
 }
 
 // In development, optionally route Neon traffic through a local Neon Local proxy.
