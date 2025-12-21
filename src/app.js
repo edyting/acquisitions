@@ -6,6 +6,7 @@ import cors from 'cors';
 import cookieParser from 'cookie-parser';
 
 import authRoutes from '#routes/auth.routes.js';
+import userRoutes from '#routes/users.routes.js';
 import { securityMiddleware } from '#middleware/security.middleware.js';
 
 
@@ -42,6 +43,7 @@ app.get('/api', (req, res) => {
 });
 
 app.use('/api/auth', authRoutes);
+app.use('/api/users', userRoutes);
 
 // Centralized error handler to ensure JSON responses and friendlier DB errors
  
@@ -60,6 +62,13 @@ app.use((err, req, res, next) => {
 
   return res.status(500).json({
     error: 'Internal server error',
+  });
+});
+
+app.use((req, res) => {
+  res.status(404).json({
+    error: 'Not Found',
+    message: 'The requested resource was not found on this server.',
   });
 });
 
